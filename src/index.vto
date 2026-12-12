@@ -1,0 +1,18 @@
+---
+title: "Caribbean Maps"
+hide_card_list: true
+---
+
+<p>Maps of the towns in <strong>Caribbean Legend: Age of Pirates (2026)</strong>, a pirate action RPG set in the Caribbean during the golden age of piracy.</p>
+
+<div class="townCards">
+  {{ for page of search.pages("type=town", "title=asc-locale") }}
+    <a class="townCard" href="{{ page.url }}">
+      <img src="{{ page.image }}" alt="{{ page.title }} map" loading="lazy">
+      <span class="townCardText">
+        <strong>{{ page.title }}</strong>
+        <span>{{ page.nation }}, {{ page.island }}</span>
+      </span>
+    </a>
+  {{ /for }}
+</div>

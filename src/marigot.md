@@ -1,0 +1,32 @@
+---
+type: town
+title: "Marigot"
+nation: "Holland"
+island: "Saint-Martin"
+colony_id: "Marigo"
+fort_value: 80
+image: "/images/marigot.png"
+game_town_id: "Marigo_town"
+services: ["Bank", "Brothel", "Church", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
+---
+
+# Marigot
+
+**Nation:** Holland  
+**Island:** Saint-Martin  
+**Fort value:** 80
+
+![Marigot map](/images/marigot.png)
+
+## What is there
+
+- Bank
+- Brothel
+- Church
+- Port
+- Port Office
+- Prison
+- Shipyard
+- Store
+- Tavern
+- Townhall

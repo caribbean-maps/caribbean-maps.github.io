@@ -1,0 +1,33 @@
+---
+type: town
+title: "Charlestown"
+nation: "England"
+island: "Nevis"
+colony_id: "Charles"
+fort_value: 55
+image: "/images/charlestown.png"
+game_town_id: "Charles_town"
+services: ["Bank", "Brothel", "Church", "Port", "Port Office", "Prison", "Sheppard's House", "Shipyard", "Store", "Tavern", "Townhall"]
+---
+
+# Charlestown
+
+**Nation:** England  
+**Island:** Nevis  
+**Fort value:** 55
+
+![Charlestown map](/images/charlestown.png)
+
+## What is there
+
+- Bank
+- Brothel
+- Church
+- Port
+- Port Office
+- Prison
+- Sheppard's House
+- Shipyard
+- Store
+- Tavern
+- Townhall

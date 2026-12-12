@@ -1,0 +1,21 @@
+{
+  "name": "caribbean-towns-wiki",
+  "private": true,
+  "type": "module",
+  "allowScripts": {
+    "esbuild": true,
+    "fsevents": false,
+    "@parcel/watcher": false
+  },
+  "scripts": {
+    "build": "lume build",
+    "serve": "lume build --serve"
+  },
+  "dependencies": {
+    "@lumeland/theme-simple-wiki": "^1.0.4"
+  },
+  "devDependencies": {
+    "@lumeland/lume": "^4.0.3",
+    "tsx": "^4.23.15"
+  }
+}

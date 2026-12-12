@@ -1,0 +1,31 @@
+---
+type: town
+title: "Providencia"
+nation: "Pirates"
+island: "Old Providence"
+colony_id: "Providencia"
+fort_value: 80
+image: "/images/providencia.png"
+game_town_id: "Providencia_town"
+services: ["Brothel", "Hoarder's House", "Port", "Port Office", "Shipyard", "Store", "Tavern", "Townhall", "Warehouse"]
+---
+
+# Providencia
+
+**Nation:** Pirates  
+**Island:** Old Providence  
+**Fort value:** 80
+
+![Providencia map](/images/providencia.png)
+
+## What is there
+
+- Brothel
+- Hoarder's House
+- Port
+- Port Office
+- Shipyard
+- Store
+- Tavern
+- Townhall
+- Warehouse

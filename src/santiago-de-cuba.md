@@ -1,0 +1,32 @@
+---
+type: town
+title: "Santiago"
+nation: "Spain"
+island: "Cuba"
+colony_id: "Santiago"
+fort_value: 70
+image: "/images/santiago_de_cuba.png"
+game_town_id: "Santiago_town"
+services: ["Bank", "Church", "Inquisition", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
+---
+
+# Santiago
+
+**Nation:** Spain  
+**Island:** Cuba  
+**Fort value:** 70
+
+![Santiago map](/images/santiago_de_cuba.png)
+
+## What is there
+
+- Bank
+- Church
+- Inquisition
+- Port
+- Port Office
+- Prison
+- Shipyard
+- Store
+- Tavern
+- Townhall
