@@ -3,15 +3,22 @@ title: "Caribbean Maps"
 hide_card_list: true
 ---
 
-<p>Maps of the towns in <strong>Caribbean Legend: Age of Pirates (2026)</strong>, a pirate action RPG set in the Caribbean during the golden age of piracy.</p>
+<p>Explore every map from <strong>Caribbean Legend: Age of Pirates (2026)</strong>: towns, caves, crypts, dungeons and grottos, all in one place.</p>
+
+{{ set sections = [
+  { title: "Towns", url: "/towns/", type: "town" },
+  { title: "Caves", url: "/caves/", type: "cave" },
+  { title: "Crypts", url: "/crypts/", type: "crypt" },
+  { title: "Dungeons", url: "/dungeons/", type: "dungeon" },
+  { title: "Grottos", url: "/grottos/", type: "grotto" }
+] }}
 
 <div class="townCards">
-  {{ for page of search.pages("type=town", "title=asc-locale") }}
-    <a class="townCard" href="{{ page.url }}">
-      <img src="{{ page.image }}" alt="{{ page.title }} map" loading="lazy">
+  {{ for section of sections }}
+    <a class="townCard" href="{{ section.url }}">
       <span class="townCardText">
-        <strong>{{ page.title }}</strong>
-        <span>{{ page.nation }}, {{ page.island }}</span>
+        <strong>{{ section.title }}</strong>
+        <span>{{ search.pages("type=" + section.type).length }} maps</span>
       </span>
     </a>
   {{ /for }}

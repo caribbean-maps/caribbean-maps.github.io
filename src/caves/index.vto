@@ -1,0 +1,18 @@
+---
+title: "Caves"
+hide_card_list: true
+---
+
+<p>Cave maps from Caribbean Legend: Age of Pirates (2026).</p>
+
+<div class="townCards">
+  {{ for page of search.pages("type=cave", "title=asc-locale") }}
+    <a class="townCard" href="{{ page.url }}">
+      <img src="{{ page.image }}" alt="{{ page.title }} map" loading="lazy">
+      <span class="townCardText">
+        <strong>{{ page.title }}</strong>
+        <span>{{ page.island }}</span>
+      </span>
+    </a>
+  {{ /for }}
+</div>

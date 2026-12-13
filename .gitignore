@@ -3,3 +3,4 @@ _cache
 node_modules
 .env
 .DS_Store
+docs

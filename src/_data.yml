@@ -3,6 +3,9 @@ logo: ""
 hide_pagination: false
 hide_card_list: false
 footer: >-
+  Maps © Philipp Rich, licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  Source: https://skorphil.github.io/caribbean-towns-wiki/<br>
   Powered by [Lume](https://lume.land) &
   [SimpleWiki](https://github.com/lumeland/theme-simple-wiki) theme
 extra_head:
