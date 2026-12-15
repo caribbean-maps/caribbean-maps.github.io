@@ -1,4 +1,6 @@
-menu_links: []
+menu_links:
+  - text: GitHub
+    href: https://github.com/caribbean-maps/caribbean-maps.github.io
 logo: ""
 hide_pagination: false
 hide_card_list: false
