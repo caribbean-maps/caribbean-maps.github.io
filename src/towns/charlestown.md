@@ -5,7 +5,7 @@ nation: "England"
 island: "Nevis"
 colony_id: "Charles"
 fort_value: 55
-image: "/images/charlestown.png"
+image: "/images/charlestown.webp"
 game_town_id: "Charles_town"
 services: ["Bank", "Brothel", "Church", "Port", "Port Office", "Prison", "Sheppard's House", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the island of Nevis.
 **Island:** Nevis  
 **Fort value:** 55
 
-![Charlestown map](/images/charlestown.png)
+![Charlestown map](/images/charlestown.webp)
 
 ## What is there
 

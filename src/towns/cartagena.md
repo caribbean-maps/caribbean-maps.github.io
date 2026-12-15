@@ -5,7 +5,7 @@ nation: "Spain"
 island: "Spanish Main (mainland)"
 colony_id: "Cartahena"
 fort_value: 45
-image: "/images/cartagena.png"
+image: "/images/cartagena.webp"
 game_town_id: "Cartahena_town"
 services: ["Bank", "Church", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the Spanish Main (mainland).
 **Island:** Spanish Main (mainland)  
 **Fort value:** 45
 
-![Cartagena map](/images/cartagena.png)
+![Cartagena map](/images/cartagena.webp)
 
 ## What is there
 

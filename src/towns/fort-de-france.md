@@ -5,7 +5,7 @@ nation: "France"
 island: "Martinique"
 colony_id: "FortFrance"
 fort_value: 80
-image: "/images/fort_de_france.png"
+image: "/images/fort_de_france.webp"
 game_town_id: "FortFrance_town"
 services: ["Bank", "Brothel", "Church", "Dungeon", "Granie's House", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the island of Martinique.
 **Island:** Martinique  
 **Fort value:** 80
 
-![Fort-de-France map](/images/fort_de_france.png)
+![Fort-de-France map](/images/fort_de_france.webp)
 
 ## What is there
 

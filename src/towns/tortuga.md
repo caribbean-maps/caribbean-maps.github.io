@@ -5,7 +5,7 @@ nation: "France"
 island: "Tortuga"
 colony_id: "Tortuga"
 fort_value: 95
-image: "/images/tortuga.png"
+image: "/images/tortuga.webp"
 game_town_id: "Tortuga_town"
 services: ["Bank", "Brothel", "Church", "D'Estre's House", "Dungeon", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the island of Tortuga.
 **Island:** Tortuga  
 **Fort value:** 95
 
-![Tortuga map](/images/tortuga.png)
+![Tortuga map](/images/tortuga.webp)
 
 ## What is there
 

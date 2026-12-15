@@ -5,7 +5,7 @@ nation: "Spain"
 island: "Spanish Main (mainland)"
 colony_id: "Panama"
 fort_value: null
-image: "/images/panama.png"
+image: "/images/panama.webp"
 game_town_id: "Panama_town"
 services: ["Bank", "Brothel", "Church", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the Spanish Main (mainland).
 **Island:** Spanish Main (mainland)  
 **Fort value:** none
 
-![Panama map](/images/panama.png)
+![Panama map](/images/panama.webp)
 
 ## What is there
 

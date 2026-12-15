@@ -5,7 +5,7 @@ nation: "Pirates"
 island: "Hispaniola"
 colony_id: "LaVega"
 fort_value: null
-image: "/images/la_vega.png"
+image: "/images/la_vega.webp"
 game_town_id: "LaVega_town"
 services: ["Port", "Port Office", "Store", "Tavern", "Townhall", "Warehouse"]
 ---
@@ -18,7 +18,7 @@ Located on the island of Hispaniola.
 **Island:** Hispaniola  
 **Fort value:** none
 
-![La Vega map](/images/la_vega.png)
+![La Vega map](/images/la_vega.webp)
 
 ## What is there
 

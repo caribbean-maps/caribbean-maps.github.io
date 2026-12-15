@@ -3,7 +3,7 @@ type: dungeon
 title: "Bermudes Dungeon"
 island: "Bermudes"
 location_id: "Bermudes_Dungeon"
-image: "/images/bermudes_dungeon_vault1.png"
+image: "/images/bermudes_dungeon_vault1.webp"
 ---
 
 # Bermudes Dungeon
@@ -12,4 +12,4 @@ Located near the Bermudes shipyard and the Bermudes shore on the island of Bermu
 
 **Island:** Bermudes
 
-![Bermudes Dungeon map](/images/bermudes_dungeon_vault1.png)
+![Bermudes Dungeon map](/images/bermudes_dungeon_vault1.webp)

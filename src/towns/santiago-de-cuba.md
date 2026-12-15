@@ -5,7 +5,7 @@ nation: "Spain"
 island: "Cuba"
 colony_id: "Santiago"
 fort_value: 70
-image: "/images/santiago_de_cuba.png"
+image: "/images/santiago_de_cuba.webp"
 game_town_id: "Santiago_town"
 services: ["Bank", "Church", "Inquisition", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the island of Cuba.
 **Island:** Cuba  
 **Fort value:** 70
 
-![Santiago map](/images/santiago_de_cuba.png)
+![Santiago map](/images/santiago_de_cuba.webp)
 
 ## What is there
 

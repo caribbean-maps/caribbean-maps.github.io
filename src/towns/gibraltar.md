@@ -5,7 +5,7 @@ nation: "Spain"
 island: "Spanish Main (mainland)"
 colony_id: "Gibraltar"
 fort_value: 90
-image: "/images/gibraltar.png"
+image: "/images/gibraltar.webp"
 game_town_id: "Gibraltar_town"
 services: ["Bank", "Church", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the Spanish Main (mainland).
 **Island:** Spanish Main (mainland)  
 **Fort value:** 90
 
-![Gibraltar map](/images/gibraltar.png)
+![Gibraltar map](/images/gibraltar.webp)
 
 ## What is there
 

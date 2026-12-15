@@ -5,7 +5,7 @@ nation: "Spain"
 island: "Spanish Main (mainland)"
 colony_id: "Cumana"
 fort_value: 75
-image: "/images/cumana.png"
+image: "/images/cumana.webp"
 game_town_id: "Cumana_town"
 services: ["Bank", "Church", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the Spanish Main (mainland).
 **Island:** Spanish Main (mainland)  
 **Fort value:** 75
 
-![Cumana map](/images/cumana.png)
+![Cumana map](/images/cumana.webp)
 
 ## What is there
 

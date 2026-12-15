@@ -5,7 +5,7 @@ nation: "Spain"
 island: "Spanish Main (mainland)"
 colony_id: "Maracaibo"
 fort_value: 90
-image: "/images/maracaibo.png"
+image: "/images/maracaibo.webp"
 game_town_id: "Maracaibo_town"
 services: ["Bank", "Church", "Commandant's House", "Ines's House", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall", "Warehouse"]
 ---
@@ -18,7 +18,7 @@ Located on the Spanish Main (mainland).
 **Island:** Spanish Main (mainland)  
 **Fort value:** 90
 
-![Maracaibo map](/images/maracaibo.png)
+![Maracaibo map](/images/maracaibo.webp)
 
 ## What is there
 

@@ -5,7 +5,7 @@ nation: "Spain"
 island: "Spanish Main (mainland)"
 colony_id: "SantaCatalina"
 fort_value: 65
-image: "/images/santa_catalina.png"
+image: "/images/santa_catalina.webp"
 game_town_id: "SantaCatalina_town"
 services: ["Bank", "Church", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the Spanish Main (mainland).
 **Island:** Spanish Main (mainland)  
 **Fort value:** 65
 
-![Santa Catalina map](/images/santa_catalina.png)
+![Santa Catalina map](/images/santa_catalina.webp)
 
 ## What is there
 

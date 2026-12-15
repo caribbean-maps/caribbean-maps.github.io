@@ -5,7 +5,7 @@ nation: "Spain"
 island: "Spanish Main (mainland)"
 colony_id: "Caracas"
 fort_value: 40
-image: "/images/caracas.png"
+image: "/images/caracas.webp"
 game_town_id: "Caracas_town"
 services: ["Bank", "Church", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the Spanish Main (mainland).
 **Island:** Spanish Main (mainland)  
 **Fort value:** 40
 
-![Caracas map](/images/caracas.png)
+![Caracas map](/images/caracas.webp)
 
 ## What is there
 

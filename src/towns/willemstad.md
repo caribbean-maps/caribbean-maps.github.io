@@ -5,7 +5,7 @@ nation: "Holland"
 island: "Curacao"
 colony_id: "Villemstad"
 fort_value: 95
-image: "/images/willemstad.png"
+image: "/images/willemstad.webp"
 game_town_id: "Villemstad_town"
 services: ["Aaron's House", "Bank", "Brothel", "Church", "Plantation", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the island of Curacao.
 **Island:** Curacao  
 **Fort value:** 95
 
-![Willemstad map](/images/willemstad.png)
+![Willemstad map](/images/willemstad.webp)
 
 ## What is there
 

@@ -5,7 +5,7 @@ nation: "England"
 island: "Barbados"
 colony_id: "Bridgetown"
 fort_value: 60
-image: "/images/bridgetown.png"
+image: "/images/bridgetown.webp"
 game_town_id: "Bridgetown_town"
 services: ["Bank", "Brothel", "Church", "Plantation", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the island of Barbados.
 **Island:** Barbados  
 **Fort value:** 60
 
-![Bridgetown map](/images/bridgetown.png)
+![Bridgetown map](/images/bridgetown.webp)
 
 ## What is there
 

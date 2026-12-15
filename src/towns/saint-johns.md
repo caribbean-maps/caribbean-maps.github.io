@@ -5,7 +5,7 @@ nation: "England"
 island: "Antigua"
 colony_id: "SentJons"
 fort_value: 75
-image: "/images/saint_johns.png"
+image: "/images/saint_johns.webp"
 game_town_id: "SentJons_town"
 services: ["Bank", "Church", "Dungeon", "Morgan's House", "Port", "Port Office", "Prison", "Shipyard", "Store", "Tavern", "Townhall"]
 ---
@@ -18,7 +18,7 @@ Located on the island of Antigua.
 **Island:** Antigua  
 **Fort value:** 75
 
-![Saint John's map](/images/saint_johns.png)
+![Saint John's map](/images/saint_johns.webp)
 
 ## What is there
 

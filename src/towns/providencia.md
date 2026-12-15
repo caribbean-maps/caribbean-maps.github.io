@@ -5,7 +5,7 @@ nation: "Pirates"
 island: "Old Providence"
 colony_id: "Providencia"
 fort_value: 80
-image: "/images/providencia.png"
+image: "/images/providencia.webp"
 game_town_id: "Providencia_town"
 services: ["Brothel", "Hoarder's House", "Port", "Port Office", "Shipyard", "Store", "Tavern", "Townhall", "Warehouse"]
 ---
@@ -18,7 +18,7 @@ Located on the island of Old Providence.
 **Island:** Old Providence  
 **Fort value:** 80
 
-![Providencia map](/images/providencia.png)
+![Providencia map](/images/providencia.webp)
 
 ## What is there
 
