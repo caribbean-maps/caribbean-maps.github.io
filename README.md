@@ -2,7 +2,7 @@
 
 Maps of towns, caves, crypts, dungeons and grottos from *Caribbean Legend: Age of Pirates (2026)*.
 
-Website: https://caribbean-maps.github.io/caribbean-maps/
+Website: https://caribbean-maps.github.io/
 
 ## License
 
