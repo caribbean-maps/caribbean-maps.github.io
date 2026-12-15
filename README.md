@@ -6,11 +6,7 @@ Website: https://caribbean-maps.github.io/
 
 ## License
 
-The maps are licensed under the custom terms in [LICENSE](LICENSE). You may link to the website and view the maps there. You may not copy, download, or redistribute the image files. The maps are published free of charge for non-commercial use only, with the credit below.
-
-Every publication must include this credit:
-
-> Based on Caribbean Legend™ by BlackMark Studio. Original game content © BlackMark Studio. All rights reserved.
+The maps are licensed under the custom terms in [LICENSE](LICENSE). You may link to the website and view the maps there. You may not copy, download, or redistribute the image files. The maps are published free of charge for non-commercial use only, with the required credits.
 
 Caribbean Legend™ and its game content are © BlackMark Studio. The permission basis is documented in [PERMISSIONS.md](PERMISSIONS.md).
 
