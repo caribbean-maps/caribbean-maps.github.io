@@ -37,10 +37,3 @@ Date received: 14 Dec 2026
 - The permission covers only the maps described in the request. It does not
   cover game content, and it does not cover adaptations unless BlackMark
   confirms them in writing.
-
-## Publication log
-
-| Platform | Link | Date published | Sent to BlackMark |
-| --- | --- | --- | --- |
-| GitHub Pages | https://caribbean-maps.github.io/caribbean-maps/ | | [ ] |
-| GitHub repository | https://github.com/caribbean-maps/caribbean-maps | | [ ] |
