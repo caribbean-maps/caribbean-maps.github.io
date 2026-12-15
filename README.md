@@ -2,17 +2,17 @@
 
 Maps of towns, caves, crypts, dungeons and grottos from *Caribbean Legend: Age of Pirates (2026)*.
 
-Website: https://skorphil.github.io/caribbean-towns-wiki/
+Website: https://caribbean-maps.github.io/caribbean-maps/
 
 ## License
 
-The maps are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). See [LICENSE](LICENSE).
+The maps are licensed under the custom terms in [LICENSE](LICENSE). You may link to the website and view the maps there. You may not copy, download, or redistribute the image files. The maps are published free of charge for non-commercial use only, with the credit below.
 
-You may share and adapt the maps, including commercially, as long as you give credit:
+Every publication must include this credit:
 
-> Maps © Philipp Rich, licensed under CC BY 4.0. Source: https://skorphil.github.io/caribbean-towns-wiki/
+> Based on Caribbean Legend™ by BlackMark Studio. Original game content © BlackMark Studio. All rights reserved.
 
-Caribbean Legend: Age of Pirates is the property of its developers. This license covers only the maps in this repository.
+Caribbean Legend™ and its game content are © BlackMark Studio. The permission basis is documented in [PERMISSIONS.md](PERMISSIONS.md).
 
 ## Build
 

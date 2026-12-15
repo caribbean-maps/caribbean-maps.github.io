@@ -3,10 +3,10 @@ logo: ""
 hide_pagination: false
 hide_card_list: false
 footer: >-
-  Maps © Philipp Rich, licensed under
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-  Source: https://skorphil.github.io/caribbean-towns-wiki/<br>
-  Powered by [Lume](https://lume.land) &
-  [SimpleWiki](https://github.com/lumeland/theme-simple-wiki) theme
+  Based on Caribbean Legend™ by BlackMark Studio.<br>
+  Original game content © BlackMark Studio. All rights reserved.<br>
+  Free non-commercial use only, see
+  [LICENSE](https://github.com/caribbean-maps/caribbean-maps/blob/main/LICENSE).
+  Source: https://caribbean-maps.github.io/caribbean-maps/<br>
 extra_head:
   - '<link rel="stylesheet" href="/townCards.css">'
