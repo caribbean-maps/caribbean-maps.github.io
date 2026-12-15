@@ -38,17 +38,6 @@ hide_card_list: true
   { title: "Grottos", url: "/grottos/", type: "grotto" }
 ] }}
 
-<div class="townCards">
-  {{ for section of sections }}
-    <a class="townCard" href="{{ section.url }}">
-      <span class="townCardText">
-        <strong>{{ section.title }}</strong>
-        <span>{{ search.pages("type=" + section.type).length }} maps</span>
-      </span>
-    </a>
-  {{ /for }}
-</div>
-
 {{ for section of sections }}
 <h2>{{ section.title }}</h2>
 
